@@ -1,0 +1,142 @@
+import { Project, ProjectStatus, LeaderboardEntry } from './types';
+
+export const MOCK_PROJECTS: Project[] = [
+  {
+    id: 'AW-2024-MUM-01',
+    name: 'Coastal Road Phase II – Worli Section',
+    department: 'Municipal Corporation of Greater Mumbai (MCGM)',
+    contractor: 'Larsen & Toubro Ltd.',
+    startDate: '2023-10-10',
+    endDate: '2025-03-15',
+    budget: 1250000000, 
+    progress: 72,
+    released: 75,
+    utilized: 70,
+    status: ProjectStatus.ON_TRACK,
+    location: 'Worli Seaface, Mumbai',
+    ward: 7,
+    description: 'Construction of the northern section of the coastal road including reclamation and tunnel portals.',
+    flags: 2,
+    coordinates: [19.0029, 72.8147]
+  },
+  {
+    id: 'AW-2024-DEL-42',
+    name: 'Smart Lighting – Chandni Chowk',
+    department: 'New Delhi Municipal Council (NDMC)',
+    contractor: 'Syska Smart Infra',
+    startDate: '2023-12-01',
+    endDate: '2024-05-20',
+    budget: 42000000,
+    progress: 100,
+    released: 100,
+    utilized: 95,
+    status: ProjectStatus.FLAGGED,
+    location: 'Chandni Chowk, Delhi',
+    ward: 12,
+    description: 'Installation of high-efficiency LED heritage lamps and integrated CCTV surveillance network.',
+    flags: 28,
+    coordinates: [28.6506, 77.2300]
+  },
+  {
+    id: 'AW-2024-BLR-19',
+    name: 'Bellandur Lake Rejuvenation',
+    department: 'BBMP - Lake Division',
+    contractor: 'Skyline Civil Works',
+    startDate: '2024-01-15',
+    endDate: '2024-12-30',
+    budget: 850000000,
+    progress: 45,
+    released: 60,
+    utilized: 58,
+    status: ProjectStatus.DELAYED,
+    location: 'Bellandur, Bengaluru',
+    ward: 150,
+    description: 'Desilting, inlet pipe diversion, and construction of a new sewage treatment plant.',
+    flags: 5,
+    coordinates: [12.9281, 77.6744]
+  },
+  {
+    id: 'AW-2024-HYD-05',
+    name: 'Metro Water Pipeline – Jubilee Hills',
+    department: 'HMWSSB',
+    contractor: 'Megha Engineering (MEIL)',
+    startDate: '2024-02-10',
+    endDate: '2024-08-15',
+    budget: 180000000,
+    progress: 88,
+    released: 90,
+    utilized: 88,
+    status: ProjectStatus.ON_TRACK,
+    location: 'Jubilee Hills, Hyderabad',
+    ward: 92,
+    description: 'Replacement of 40-year-old cast iron water mains with high-pressure HDPE pipelines.',
+    flags: 0,
+    coordinates: [17.4326, 78.4071]
+  },
+  {
+    id: 'AW-2024-PNQ-10',
+    name: 'Riverside Walkway – Mutha Riverfront',
+    department: 'Pune Municipal Corporation (PMC)',
+    contractor: 'SunEdison Urban Infra',
+    startDate: '2024-03-05',
+    endDate: '2025-01-10',
+    budget: 55000000,
+    progress: 25,
+    released: 30,
+    utilized: 25,
+    status: ProjectStatus.ON_TRACK,
+    location: 'Shivajinagar, Pune',
+    ward: 14,
+    description: 'Pedestrian plaza, cycling track, and public seating installation along the riverfront.',
+    flags: 1,
+    coordinates: [18.5312, 73.8445]
+  },
+  {
+    id: 'AW-2026-SOL-301',
+    name: 'Smart Drainage – Ward 301',
+    department: 'Solapur Municipal Corporation (SMC)',
+    contractor: 'Civic-Build Corp',
+    startDate: '2025-08-12',
+    endDate: '2026-05-30',
+    budget: 120000000,
+    progress: 45,
+    released: 85, 
+    utilized: 70, 
+    status: ProjectStatus.FLAGGED, 
+    location: 'Solapur North',
+    ward: 301, 
+    description: 'Installation of high-capacity storm drains. Discrepancy detected: Billing claims 70% but telemetry shows 45%.',
+    flags: 14,
+    coordinates: [17.6599, 75.9064]
+  },
+  {
+    id: 'AW-2025-DONE-01',
+    name: 'Pave-Path Pedestrian Bridge',
+    department: 'Pune Municipal Corporation (PMC)',
+    contractor: 'Green-Way Builders',
+    startDate: '2024-05-10',
+    endDate: '2025-12-15',
+    budget: 25000000,
+    progress: 100,
+    released: 100,
+    utilized: 98,
+    status: ProjectStatus.ON_TRACK, 
+    location: 'Heritage District, Pune',
+    ward: 12,
+    description: 'VERIFIED: 100% Physical completion confirmed by citizen audits. Final budget utilized: 98%.',
+    flags: 0,
+    coordinates: [18.5204, 73.8567]
+  }
+];
+
+export const WARD_LEADERBOARD: LeaderboardEntry[] = [
+  { id: 'w1', name: 'G South Ward - Mumbai', onTimePercentage: 96, avgDelay: 1, satisfactionScore: 4.9, totalFlags: 8, rank: 1 },
+  { id: 'w2', name: 'Jubilee Hills - Hyderabad', onTimePercentage: 91, avgDelay: 4, satisfactionScore: 4.6, totalFlags: 14, rank: 2 },
+  { id: 'w3', name: 'Ward 150 - Bellandur', onTimePercentage: 62, avgDelay: 45, satisfactionScore: 2.1, totalFlags: 82, rank: 3 }
+];
+
+export const CONTRACTOR_LEADERBOARD: LeaderboardEntry[] = [
+  { id: 'c1', name: 'Larsen & Toubro Ltd.', onTimePercentage: 97, avgDelay: 2, satisfactionScore: 4.8, totalFlags: 4, rank: 1 },
+  { id: 'c2', name: 'Megha Engineering (MEIL)', onTimePercentage: 89, avgDelay: 6, satisfactionScore: 4.4, totalFlags: 12, rank: 2 },
+  { id: 'c3', name: 'Skyline Civil Works', onTimePercentage: 55, avgDelay: 35, satisfactionScore: 2.5, totalFlags: 94, rank: 3 }
+];

@@ -1,0 +1,9 @@
+
+{
+  "name": "Audit-Walk",
+  "description": "A public infrastructure tracking platform for municipal accountability, featuring real-time project monitoring, citizen-led audits, and transparency leaderboards.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
